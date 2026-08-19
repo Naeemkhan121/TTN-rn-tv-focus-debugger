@@ -3,3 +3,9 @@ dist/
 coverage/
 *.log
 .DS_Store
+.github/
+.vscode/
+.cursor/
+.cursorrules
+.cursorignore
+changelog.md

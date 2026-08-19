@@ -157,7 +157,6 @@ const prompt = buildFocusDebugPrompt({
   additionalContext: 'Focus disappears after FlatList scroll',
 });
 
-// Copy `prompt` into your AI assistant
 ```
 
 ## Platform notes
