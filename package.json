@@ -1,0 +1,64 @@
+{
+  "name": "rn-tv-focus-debugger",
+  "version": "0.1.0",
+  "description": "Lightweight dev-only focus and spatial navigation debugger for React Native TV apps",
+  "license": "MIT",
+  "author": "Mohd Naeeem",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/rn-tv-focus-debugger.git"
+  },
+  "keywords": [
+    "react-native",
+    "tv",
+    "focus",
+    "spatial-navigation",
+    "debugging",
+    "webos",
+    "tizen",
+    "vidaa",
+    "android-tv",
+    "tvos"
+  ],
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "lint": "tsc --noEmit",
+    "test": "jest",
+    "test:benchmark": "jest __tests__/benchmark.test.ts",
+    "benchmark": "npx tsx scripts/benchmark-rapid-keys.ts",
+    "prepublishOnly": "npm run build && npm test && npm run test:benchmark"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-native": ">=0.73.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/react": "^18.3.18",
+    "react": "^18.3.1",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.5",
+    "tsup": "^8.3.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
